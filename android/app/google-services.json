@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "503316878217",
+    "project_id": "peregrina-75cf4",
+    "storage_bucket": "peregrina-75cf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503316878217:android:dc578e8f33a824ff41c758",
+        "android_client_info": {
+          "package_name": "com.example.peregrina_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYA7vNhPGSd_WGQPS8Ts2laWv-N6L79bU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
